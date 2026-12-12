@@ -50,8 +50,8 @@ h1{font:800 clamp(28px,8vw,38px)/1.05 Orbitron,sans-serif;margin:14px 0 6px;lett
 .save svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <nav class="acts" aria-label="Azioni rapide">
-  <a class="act" href="tel:+393934024964"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Chiama</a>
-  <a class="act" href="https://wa.me/393934024964"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 7.7 19.4z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg>WhatsApp</a>
+  <a class="act" href="tel:+393934024864"><svg viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Chiama</a>
+  <a class="act" href="https://wa.me/393934024864"><svg viewBox="0 0 24 24"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 7.7 19.4z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"/></svg>WhatsApp</a>
   <a class="act" href="mailto:cybernetlab24@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
   <a class="act" href="https://www.cybernetlab.it"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Sito</a>
 </nav>
@@ -70,7 +70,7 @@ h1{font:800 clamp(28px,8vw,38px)/1.05 Orbitron,sans-serif;margin:14px 0 6px;lett
 .cp.ok{border-color:var(--cyan);color:#fff}
 </style>
 <ul class="list">
-  <li class="row"><div><span class="k">Telefono</span><a class="v" href="tel:+393934024964">+39 393 402 4964</a></div><button class="cp" data-c="+393934024964">Copia</button></li>
+  <li class="row"><div><span class="k">Telefono</span><a class="v" href="tel:+393934024864">+39 393 402 4864</a></div><button class="cp" data-c="+393934024864">Copia</button></li>
   <li class="row"><div><span class="k">Email</span><a class="v" href="mailto:cybernetlab24@gmail.com">cybernetlab24@gmail.com</a></div><button class="cp" data-c="cybernetlab24@gmail.com">Copia</button></li>
   <li class="row"><div><span class="k">Sito web</span><a class="v" href="https://www.cybernetlab.it">www.cybernetlab.it</a></div><button class="cp" data-c="https://www.cybernetlab.it">Copia</button></li>
   <li class="row"><div><span class="k">Indirizzo</span><a class="v" href="https://www.google.com/maps/search/?api=1&query=Via%20Agostino%20Chiodo%2010%2C%20Savona">Via Agostino Chiodo 10<br>17100 Savona (SV)</a></div><button class="cp" data-c="Via Agostino Chiodo 10, Savona">Copia</button></li>
@@ -95,7 +95,7 @@ h1{font:800 clamp(28px,8vw,38px)/1.05 Orbitron,sans-serif;margin:14px 0 6px;lett
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 <script>
 {
-const vcf=["BEGIN:VCARD","VERSION:3.0","N:Maiello;Marco;;;","FN:Marco Maiello","ORG:CybernetLab","TEL;TYPE=CELL:+393934024964","EMAIL:cybernetlab24@gmail.com","URL:https://www.cybernetlab.it","ADR;TYPE=WORK:;;Via Agostino Chiodo 10;Savona;SV;17100;Italia","END:VCARD"].join("\r\n");
+const vcf=["BEGIN:VCARD","VERSION:3.0","N:Maiello;Marco;;;","FN:Marco Maiello","ORG:CybernetLab","TEL;TYPE=CELL:+393934024864","EMAIL:cybernetlab24@gmail.com","URL:https://www.cybernetlab.it","ADR;TYPE=WORK:;;Via Agostino Chiodo 10;Savona;SV;17100;Italia","END:VCARD"].join("\r\n");
 const box=document.getElementById("qr");
 try{const q=qrcode(0,"M");q.addData(vcf);q.make();box.innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true});}catch(e){box.textContent="QR non disponibile";}
 document.getElementById("save").addEventListener("click",()=>{
